@@ -1,11 +1,9 @@
-<?php
-$namaWebsite = "Dapoer Warisan Ibu";
-?>
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dapoer Warisan Ibu by Ermi N — hidangan rumahan dengan cita rasa tradisi.">
     <title>Dapoer Warisan Ibu By Ermi N</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -120,7 +118,6 @@ $namaWebsite = "Dapoer Warisan Ibu";
         </div>
 
         <div class="menu-grid">
-
             <article class="menu-card">
                 <div class="menu-image">
                     <img src="assets/images/ayam-katsu.webp" alt="Ricebowl Ayam Katsu">
@@ -230,7 +227,6 @@ $namaWebsite = "Dapoer Warisan Ibu";
                     <p class="menu-price">Rp2.500</p>
                 </div>
             </article>
-
         </div>
     </section>
 
@@ -269,8 +265,11 @@ $namaWebsite = "Dapoer Warisan Ibu";
     <h3>Dapoer Warisan Ibu</h3>
     <p>BY ERMI N.</p>
     <p>Cita Rasa Tradisi, Kehangatan dari Hati.</p>
-    <small>&copy; <?= date('Y') ?> Dapoer Warisan Ibu. All Rights Reserved.</small>
+    <small>&copy; <span id="current-year"></span> Dapoer Warisan Ibu. All Rights Reserved.</small>
 </footer>
 
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>

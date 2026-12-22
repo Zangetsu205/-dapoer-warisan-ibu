@@ -3,3 +3,9 @@
 *.backup
 *.backup*
 backup_*/
+
+# Vercel local project metadata
+.vercel/
+
+# Windows download metadata sidecars
+*:Zone.Identifier
